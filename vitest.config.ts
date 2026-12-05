@@ -36,6 +36,13 @@ export default defineConfig({
     coverage: {
       provider: "v8",
       reportsDirectory: "coverage",
+      thresholds: {
+        perFile: true,
+        lines: 80,
+        branches: 80,
+        functions: 80,
+        statements: 80,
+      },
       include: ["src/**/*.ts"],
       exclude: ["src/**/*.d.ts", "src/**/*.spec.ts", "src/**/*.integration-spec.ts", "src/library/prisma/generate/**"],
     },

@@ -95,6 +95,24 @@ describe("loadBullmqConfig", () => {
     expect(() => loadBullmqConfig(appRoot)).toThrow("BullMQ 配置文件至少要包含一项队列配置");
   });
 
+  // 目的：让启动错误能区分配置文件损坏和字段校验失败。
+  // 总结：文件内容不是合法 JSON 时，错误说明是解析失败。
+  it("reports invalid JSON before validating fields", () => {
+    fs.writeFileSync(path.join(appRoot, "env/bullmq.config.json"), "{");
+
+    // 期待：错误明确指出无法解析 BullMQ 配置。
+    expect(() => loadBullmqConfig(appRoot)).toThrow("解析 BullMQ 配置文件失败");
+  });
+
+  // 目的：防止直接传入对象时跳过配置列表的结构检查。
+  // 总结：即使单项配置有效，文件顶层也必须是数组。
+  it("rejects a config object without an enclosing array", () => {
+    writeBullmqConfig(completeConfigItem);
+
+    // 期待：错误明确说明配置文件需要数组。
+    expect(() => loadBullmqConfig(appRoot)).toThrow("BullMQ 配置文件必须是 JSONC 数组");
+  });
+
   it("strips undeclared properties from valid config", () => {
     writeBullmqConfig([{ ...completeConfigItem, undeclared: "removed" }]);
 
