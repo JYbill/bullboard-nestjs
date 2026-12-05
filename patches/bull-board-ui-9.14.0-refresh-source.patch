@@ -1,4 +1,4 @@
-# Apply to felixmosh/bull-board tag v9.13.2 with git apply.
+# Apply to felixmosh/bull-board tag v9.14.0 with git apply.
 # Install its locked dependencies with corepack yarn install --immutable.
 # Build @bull-board/api, then build @bull-board/ui with their workspace build scripts.
 # Diff the resulting UI dist against the npm tarball with git diff --no-renames.

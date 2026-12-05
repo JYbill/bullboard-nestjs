@@ -1,35 +1,45 @@
 {
-  "version": 1,
   "skills": {
     "ddt": {
-      "source": "JYbill/xqv-skills",
-      "sourceType": "github",
+      "commit": "d6fe7ce2ebce6659b7de379a3e8ab98baa76c588",
+      "computedHash": "3473da3fbc29ce6ef010229a4d51f18b6c911ff34ae32a964af8cc7621902995",
+      "installMode": "copy",
       "skillPath": "skills/ddt/SKILL.md",
-      "computedHash": "d1b038f9a38b310c51b4e47013b9329e76be3b3368ab22c695d44402c28eccc6"
+      "source": "JYbill/xqv-skills",
+      "sourceType": "github"
     },
     "notes": {
-      "source": "JYbill/xqv-skills",
-      "sourceType": "github",
+      "commit": "d6fe7ce2ebce6659b7de379a3e8ab98baa76c588",
+      "computedHash": "01d5e0ddb2f608b46bbcee8fc9d3306273d21aeceb494255ee8804849d868b67",
+      "installMode": "copy",
       "skillPath": "skills/notes/SKILL.md",
-      "computedHash": "305bf3e8a5c0cca0d0b7529abb6c90418595ee8802f20c959d80864320655852"
+      "source": "JYbill/xqv-skills",
+      "sourceType": "github"
     },
     "summary": {
-      "source": "JYbill/xqv-skills",
-      "sourceType": "github",
+      "commit": "d6fe7ce2ebce6659b7de379a3e8ab98baa76c588",
+      "computedHash": "6e587e5c6950e2931ee805d90bc8e9ee5b22c64bc6012634d1e76e8aab26749b",
+      "installMode": "copy",
       "skillPath": "skills/summary/SKILL.md",
-      "computedHash": "0f3440e658c9fd0e242968c5aa2ecd35659aea31041635f2d91a556af45b378c"
+      "source": "JYbill/xqv-skills",
+      "sourceType": "github"
     },
     "test-optimize": {
-      "source": "JYbill/xqv-skills",
-      "sourceType": "github",
+      "commit": "d6fe7ce2ebce6659b7de379a3e8ab98baa76c588",
+      "computedHash": "f665f5a41de3c77a2c34decb6f70ff0c7a05a25685a865ee993aacd16b562922",
+      "installMode": "copy",
       "skillPath": "skills/test-optimize/SKILL.md",
-      "computedHash": "693a410b156b3e3e13c7f43880fb7d30d9968a35fd12739ca184d184b64d3339"
+      "source": "JYbill/xqv-skills",
+      "sourceType": "github"
     },
     "upgrade-project": {
-      "source": "JYbill/xqv-skills",
-      "sourceType": "github",
+      "commit": "d6fe7ce2ebce6659b7de379a3e8ab98baa76c588",
+      "computedHash": "3b856562f01b1ccb7119a46b8d72a3eeea0c1a61c402da708fccc1924700f929",
+      "installMode": "copy",
       "skillPath": "skills/upgrade-project/SKILL.md",
-      "computedHash": "c597ac07a2c42d7d4c058191d4a1fbefd1451ac4f11bef08dcf6761b2b05ce7d"
+      "source": "JYbill/xqv-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
