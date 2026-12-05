@@ -1,7 +1,7 @@
 # 技术栈
 
 - 运行时与语言：Node.js、TypeScript 6、NestJS 12，TypeScript 模块配置遵循 `tsconfig.json` 的 `NodeNext`。
-- HTTP 与管理界面：`@nestjs/platform-express`、Express、`@bull-board/api`、`@bull-board/express`。
+- HTTP 与管理界面：`@nestjs/platform-node` 提供外层 HTTP 服务，Bull Board 通过 `@bull-board/api` 和 `@bull-board/express` 挂载。
 - 队列与缓存连接：BullMQ 6、ioredis 6，Redis 连接和队列定义通过配置装配。
 - 配置与校验：`@nestjs/config`、Zod 4、NestJS Standard Schema。
 - 测试与质量工具：Vitest、unplugin-swc、Supertest、Oxlint、Oxfmt。

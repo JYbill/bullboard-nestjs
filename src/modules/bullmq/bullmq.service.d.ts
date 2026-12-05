@@ -5,7 +5,7 @@ export type RedisPingClient = RedisClient & {
   ping(): Promise<string>;
 };
 
-/** AppModule 持有的共享 Redis 客户端。 */
+/** BullmqService 持有的共享 Redis 客户端。 */
 export type RedisClientItem = {
   client: RedisPingClient;
   connection: RedisConnection;

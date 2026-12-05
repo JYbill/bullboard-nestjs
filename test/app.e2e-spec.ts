@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { Test, type TestingModule } from "@nestjs/testing";
+import { NodeAdapter } from "@nestjs/platform-node";
 import type { INestApplication } from "@nestjs/common";
 import request from "supertest";
 import { AppModule } from "@/app.module.js";
@@ -12,7 +13,7 @@ describe("App (e2e)", () => {
       imports: [AppModule],
     }).compile();
 
-    app = moduleFixture.createNestApplication();
+    app = moduleFixture.createNestApplication(new NodeAdapter({ trustProxy: true }));
     await app.init();
   });
 
